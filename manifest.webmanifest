@@ -1,0 +1,11 @@
+{
+  "name": "Purple Moon — پلنر لونا",
+  "short_name": "Purple Moon",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#160d20",
+  "theme_color": "#160d20",
+  "icons": []
+}
